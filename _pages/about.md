@@ -44,3 +44,7 @@ My research sits at the intersection of time-resolved spectroscopy, photochemist
 My technical background spans four areas: mechanistic physical organic chemistry; time-resolved spectroscopy (fs/ns transient absorption, steady-state EPR, U-PSD TREPR) and kinetic-constraint global data modeling; quantum chemical calculations (Gaussian, ORCA, xtb); and scientific programming and AI-assisted research workflows (Python, MATLAB, C#).
 
 In 2025, I was selected as one of 30 Chinese PhD students to attend the **74th Lindau Nobel Laureate Meeting** in Germany, and I have received presentation awards at regional and international symposia. Ultimately, I aim to lead an independent research group advancing radical chemistry and time-resolved mechanistic science while mentoring the next generation of physical organic chemists.
+
+## Links
+
+- [Chemistry tools — online demo](https://demo.jianqingqi.tech/) — interactive previews of Structa (structure editor), Shifts (NMR processing) and records (electronic lab notebook).
